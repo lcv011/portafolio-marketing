@@ -4,11 +4,16 @@ Página web estática (HTML, CSS y JavaScript, sin instalación ni compilación)
 
 - `index.html`: contenido, estilos e interacciones
 - `ariana.webp`: retrato de la portada
+- `proyectos/`: videos (MP4), portadas (WebP) y plan de marketing (PDF)
 - `favicon.svg`: ícono de la pestaña
 
 ## Agregar piezas del encuentro
 
 Copia el afiche, las fotos o el video a esta carpeta y agrégalos a la lista `piezas` en `index.html`.
+
+## Agregar proyectos
+
+Copia el video `nombre.mp4` y su portada `nombre.webp` en `proyectos/` y agrégalo a la lista `obras` en `index.html`. GitHub no acepta archivos de más de 100 MB.
 
 ## Vercel
 

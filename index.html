@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Ariana Morales Cateriano</title>
-<meta name="claude:search" content="Portafolio web personal de Ariana Morales Cateriano, estudiante de Ciencias de la Comunicación. Presenta su perfil, herramientas, un proyecto de voluntariado, certificaciones y contacto. Incluye stickers que se arrastran, áreas que resaltan texto y un escenario animado. Estilo collage en rosados y ciruela, con retrato en blanco y negro. También: portfolio, CV web, página personal.">
+<meta name="claude:search" content="Portafolio web personal de Ariana Morales Cateriano, estudiante de Ciencias de la Comunicación. Presenta su perfil, herramientas, un proyecto de voluntariado, certificaciones y contacto. Reúne videos y un plan de marketing en PDF que se filtran por habilidad. Incluye stickers que se arrastran, áreas que resaltan texto y un escenario animado. Estilo collage en rosados y ciruela, con retrato en blanco y negro. También: portfolio, CV web, página personal.">
 <meta name="description" content="Portafolio 2026 de Ariana Morales Cateriano: comunicación institucional, marketing y diseño gráfico.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:title" content="Ariana Morales Cateriano | Portafolio 2026">
@@ -90,6 +90,40 @@ mark.lit{background:#f092b4;box-shadow:0 0 0 3px #f092b4}
 .ico{width:76px;height:76px;border-radius:50%;background:var(--pink);display:grid;place-items:center}
 .ico svg{width:36px;height:36px}
 
+/* proyectos */
+#proyectos{margin-top:clamp(56px,7vw,88px)}
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}
+.filters button{min-height:44px;padding:8px 22px;border:0;border-radius:99px;background:var(--panel);color:inherit;font:inherit;cursor:pointer;transition:background .2s}
+.filters button:hover{background:var(--pink)}
+.filters button[aria-pressed=true]{background:var(--ink);color:#fff}
+.works{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.works .wide{grid-column:span 2}.works .doc{grid-column:1/-1}
+.works li[hidden]{display:none}
+.vid{position:relative;display:block;width:100%;height:100%;padding:0;border:0;border-radius:20px;overflow:hidden;background:var(--wine);color:#fff;font:inherit;text-align:left;cursor:pointer}
+.vid img{display:block;width:100%;height:100%;aspect-ratio:9/16;object-fit:cover;transition:transform .35s}
+.wide .vid img{aspect-ratio:16/9}
+.vid:hover img{transform:scale(1.04)}
+.vid::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#331329e6)}
+.vid .cap{position:absolute;z-index:1;left:18px;right:80px;bottom:16px}
+.cap strong{display:block;font:400 clamp(19px,1.9vw,25px)/1.12 var(--serif)}
+.cap small{font-size:15px}
+.play{position:absolute;z-index:1;right:16px;bottom:16px;width:56px;height:56px;border-radius:50%;background:var(--ink);border:2px solid #fff3f1;display:grid;place-items:center;transition:background .2s}
+.vid:hover .play{background:var(--deep)}
+.play svg{width:24px;height:24px;margin-left:4px;fill:#fff}
+.doc article{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);background:#f3b3ca;border-radius:20px;overflow:hidden}
+.doc .sheet{position:relative;min-height:300px;overflow:hidden;background:var(--pink)}
+.doc .sheet img{position:absolute;left:50%;top:32px;width:min(270px,78%);height:auto;transform:translateX(-50%) rotate(-4deg);box-shadow:10px 10px 0 #c97a9b}
+.doc .txt{padding:clamp(24px,3.6vw,44px)}
+.doc h3{font-size:clamp(26px,2.8vw,36px)}
+.doc p{margin:12px 0 18px;max-width:60ch}
+.doc ul{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.doc .btn{background:var(--ink);color:#fff}.doc .btn:hover{background:var(--deep);border-color:var(--deep)}
+dialog{border:0;border-radius:20px;padding:16px;background:var(--wine);color:#fff3f1;max-width:min(1040px,100vw - 24px);max-height:calc(100dvh - 24px)}
+dialog::backdrop{background:#1d0a17d9}
+.phead{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:14px}
+.phead .btn{border-color:#fff3f1;min-height:44px;padding:6px 18px;flex:none}
+dialog video{display:block;margin:auto;max-width:100%;max-height:calc(100dvh - 130px);border-radius:12px;background:#000}
+
 /* proyecto */
 .proj{margin-block:clamp(56px,7vw,88px);background:linear-gradient(105deg,#451930,#7c2c4f);color:#ffeef2;border-radius:26px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,52px);padding:clamp(24px,4vw,48px);align-items:center}
 .proj h2{color:#f9bdd1;align-items:flex-start}
@@ -147,6 +181,9 @@ footer .btn{min-height:44px;padding:6px 18px;font-size:15px}
 .hero{grid-template-columns:minmax(0,1fr);gap:0}.hi{padding:16px 0 24px}
 .blob{display:none}
 .certs{grid-template-columns:minmax(0,1fr)}
+.works{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.doc article{grid-template-columns:minmax(0,1fr)}.doc .sheet{min-height:230px}
+.vid .cap{left:12px;right:56px;bottom:12px}.cap strong{font-size:18px;overflow-wrap:anywhere}.play{width:44px;height:44px;right:10px;bottom:10px}.play svg{width:18px;height:18px}
 footer li{grid-template-columns:42px minmax(0,1fr);gap:8px 10px}footer li>svg{width:42px;height:42px}footer li a{font-size:clamp(13px,3.9vw,17px)}.stk.bubble{padding:8px 12px;font-size:16px}footer li .btn{grid-column:2;justify-self:start}
 .logo{font-size:23px}header .btn{padding-inline:18px;min-height:44px}
 .corner{width:110px;height:100px}}
@@ -163,7 +200,7 @@ footer li{grid-template-columns:42px minmax(0,1fr);gap:8px 10px}footer li>svg{wi
 
 <div class="bar"><header class="w">
 <a class="logo" href="#inicio"><span>Ariana<br>Morales</span><svg class="star" aria-hidden="true"><use href="#s"/></svg></a>
-<nav aria-label="Secciones"><a href="#inicio" aria-current="true">Inicio</a><a href="#sobre-mi">Sobre mí</a><a href="#habilidades">Habilidades</a><a href="#proyecto">Proyecto</a><a href="#certificaciones">Certificaciones</a></nav>
+<nav aria-label="Secciones"><a href="#inicio" aria-current="true">Inicio</a><a href="#sobre-mi">Sobre mí</a><a href="#habilidades">Habilidades</a><a href="#proyectos">Proyectos</a><a href="#certificaciones">Certificaciones</a></nav>
 <a class="btn" href="#contacto">Contacto</a>
 </header></div>
 <div class="top" id="inicio">
@@ -200,13 +237,21 @@ footer li{grid-template-columns:42px minmax(0,1fr);gap:8px 10px}footer li>svg{wi
 <p>También he organizado actividades de voluntariado de hasta 50 asistentes, una experiencia que fortaleció mi organización, iniciativa y trabajo en equipo. Me entusiasma seguir aprendiendo y aportar ideas frescas a cada proyecto.</p>
 </section>
 <section id="habilidades"><h2><svg class="star" aria-hidden="true"><use href="#s"/></svg>Herramientas y habilidades</h2>
-<p class="tip">Toca un área para ver en mi presentación cómo la trabajo.</p>
+<p class="tip">Toca Video o Marketing para ver esos proyectos.</p>
 <ul class="skills">
 <li><button type="button" data-k="d" aria-pressed="false"><span class="ico"><svg viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M4 20l1.2-5L16.5 3.7a1.8 1.8 0 0 1 2.6 0l1.2 1.2a1.8 1.8 0 0 1 0 2.6L9 18.8ZM14 6.2l3.8 3.8"/></svg></span><span><strong>Diseño</strong>Canva, Photoshop, Illustrator, CorelDRAW</span></button></li>
 <li><button type="button" data-k="v" aria-pressed="false"><span class="ico"><svg viewBox="0 0 24 24" class="line" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9v6l5-3Z" fill="currentColor"/></svg></span><span><strong>Video</strong>CapCut</span></button></li>
 <li><button type="button" data-k="m" aria-pressed="false"><span class="ico"><svg viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M4 21v-5M10 21v-8M16 21v-6M21 21V11M3 11l6-5 5 4 7-7M16 3h5v5"/></svg></span><span><strong>Marketing</strong>Redes sociales, storytelling, Power BI</span></button></li>
 </ul></section>
 </div>
+
+<section class="w" id="proyectos">
+<h2 class="rule"><svg class="star" aria-hidden="true"><use href="#s"/></svg>Proyectos</h2>
+<div class="filters" role="group" aria-label="Filtrar proyectos"><button type="button" data-f="" aria-pressed="true">Todos</button><button type="button" data-f="v" aria-pressed="false">Video</button><button type="button" data-f="m" aria-pressed="false">Marketing</button></div>
+<ul class="works" id="works" aria-live="polite"></ul>
+</section>
+
+<dialog id="player" aria-labelledby="ptitle"><div class="phead"><h3 id="ptitle"></h3><button class="btn" id="pclose" type="button">Cerrar</button></div><video id="pvideo" controls playsinline preload="none"></video></dialog>
 
 <section class="proj w" id="proyecto">
 <div><h2><svg class="star" aria-hidden="true"><use href="#s"/></svg>Primer Encuentro Cultural de Voluntarios</h2>
@@ -280,13 +325,46 @@ fb.addEventListener('click',()=>{
 });
 function end(){clearTimeout(stop);box.classList.remove('go');fb.textContent='Animar al público'}
 
-// Áreas: resaltan su parte en la presentación
-const areas=[...document.querySelectorAll('.skills button')];
+// Proyectos: tipo 'v' es Video y 'm' es Marketing. Los archivos están en la carpeta proyectos.
+const obras=[
+  {k:'v',f:'un-dia-que-hizo-mas-corta-la-distancia',t:'Un día que hizo más corta la distancia',d:'0:43'},
+  {k:'v',f:'dia-de-la-radio',t:'Día de la radio',d:'0:44'},
+  {k:'v',f:'dia-community-manager',t:'Día del community manager',d:'0:45'},
+  {k:'v',f:'dia-periodista-deportivo',t:'Día del periodista deportivo',d:'0:43'},
+  {k:'v',f:'santuario-de-chapi',t:'Santuario de Chapi, A Nada Podcast',d:'9:52',ancho:true},
+  {k:'v',f:'plan-de-marketing-explicado',t:'El plan de marketing de Doditos, en video',d:'1:14',ancho:true},
+  {k:'m',f:'plan-de-marketing-doditos'}];
+document.getElementById('works').innerHTML=obras.map((o,i)=>o.k==='v'
+  ?`<li data-k="v"${o.ancho?' class="wide"':''}><button class="vid" type="button" data-i="${i}" aria-label="Reproducir: ${o.t}"><img src="proyectos/${o.f}.webp" width="${o.ancho?960:540}" height="${o.ancho?540:960}" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l18 10L4 22Z"/></svg></span><span class="cap"><strong>${o.t}</strong><small>Video, ${o.d}</small></span></button></li>`
+  :`<li data-k="m" class="doc"><article><div class="sheet"><img src="proyectos/${o.f}.webp" width="744" height="1053" alt="Portada del plan de marketing de Doditos S&amp;D" loading="lazy"></div><div class="txt"><h3>Plan de marketing para Doditos S&amp;D</h3><p>Plan estratégico para una empresa arequipeña de catering y eventos, de enero a junio de 2027. Su objetivo es aumentar en 18 % las ventas del semestre, con la campaña «Todo en uno, todo Doditos».</p><ul><li class="pill">Análisis PESTEL y FODA</li><li class="pill">Buyer persona</li><li class="pill">Objetivos SMART</li><li class="pill">Marketing mix (4P)</li><li class="pill">Presupuesto</li><li class="pill">Campaña integrada</li></ul><a class="btn" href="proyectos/${o.f}.pdf" target="_blank" rel="noopener">Ver el plan completo (PDF)</a></div></article></li>`).join('');
+
+const dlg=document.getElementById('player'),vid=document.getElementById('pvideo');
+document.getElementById('works').addEventListener('click',e=>{
+  const c=e.target.closest('.vid');if(!c)return;
+  const o=obras[c.dataset.i];
+  document.getElementById('ptitle').textContent=o.t;
+  vid.width=o.ancho?1280:720;vid.height=o.ancho?720:1280;vid.style.width='auto';vid.style.height='auto';
+  vid.poster=`proyectos/${o.f}.webp`;vid.src=`proyectos/${o.f}.mp4`;
+  dlg.showModal();vid.play().catch(()=>{});
+});
+document.getElementById('pclose').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',()=>{vid.pause();vid.removeAttribute('src');vid.load()});
+
+// Áreas y filtros: marcan la presentación y muestran los proyectos de esa habilidad
+const areas=[...document.querySelectorAll('.skills button')],filtros=[...document.querySelectorAll('.filters button')];
+function elegir(k){
+  const hay=obras.some(o=>o.k===k);
+  for(const a of areas)a.setAttribute('aria-pressed',a.dataset.k===k);
+  for(const m of document.querySelectorAll('mark'))m.classList.toggle('lit',m.dataset.k===k);
+  for(const f of filtros)f.setAttribute('aria-pressed',f.dataset.f===(hay?k:''));
+  for(const l of document.getElementById('works').children)l.hidden=hay&&l.dataset.k!==k;
+  return hay;
+}
+for(const f of filtros)f.addEventListener('click',()=>elegir(f.dataset.f));
 for(const a of areas)a.addEventListener('click',()=>{
-  const on=a.getAttribute('aria-pressed')!=='true';
-  for(const o of areas)o.setAttribute('aria-pressed',on&&o===a);
-  for(const m of document.querySelectorAll('mark'))m.classList.toggle('lit',on&&m.dataset.k===a.dataset.k);
-  if(on&&innerWidth<=860)document.getElementById('sobre-mi').scrollIntoView();
+  if(elegir(a.dataset.k))document.getElementById('proyectos').scrollIntoView();
+  else if(innerWidth<=860)document.getElementById('sobre-mi').scrollIntoView();
 });
 
 // Stickers de la portada: se tocan, se arrastran y se mueven con las flechas
