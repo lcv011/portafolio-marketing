@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Ariana Morales Cateriano</title>
-<meta name="claude:search" content="Portafolio web personal de Ariana Morales Cateriano, estudiante de Ciencias de la Comunicación. Presenta su perfil, herramientas, un proyecto de voluntariado, certificaciones y contacto. Reúne videos y un plan de marketing en PDF que se filtran por habilidad. Incluye stickers que se arrastran, áreas que resaltan texto y un escenario animado. Estilo collage en rosados y ciruela, con retrato en blanco y negro. También: portfolio, CV web, página personal.">
+<meta name="claude:search" content="Portafolio web personal de Ariana Morales Cateriano, estudiante de Ciencias de la Comunicación. Presenta su perfil, herramientas, un proyecto de voluntariado, certificaciones y contacto. Reúne videos y un plan de marketing en PDF que se filtran por habilidad, y muestra cada certificado al tocarlo. Incluye stickers que se arrastran, áreas que resaltan texto y un escenario animado. Estilo collage en rosados y ciruela, con retrato en blanco y negro. También: portfolio, CV web, página personal.">
 <meta name="description" content="Portafolio 2026 de Ariana Morales Cateriano: comunicación institucional, marketing y diseño gráfico.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:title" content="Ariana Morales Cateriano | Portafolio 2026">
@@ -153,8 +153,17 @@ dialog video{display:block;margin:auto;max-width:100%;max-height:calc(100dvh - 1
 
 .rule::after{content:"";flex:1;margin-left:8px;border-top:1.5px solid var(--pink)}
 .certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:30px 0 clamp(56px,7vw,88px)}
-.certs li{transition:transform .25s,box-shadow .25s;background:#f3b3ca;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.certs li{position:relative;transition:transform .25s,box-shadow .25s;background:#f3b3ca;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
 .certs li:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 14px 0 -4px #f3bace}
+.certs h3{flex:1}
+.ver{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0;border:0;background:none;color:#a52c61;font:inherit;font-weight:500;cursor:pointer}
+.ver svg{width:20px;height:20px;transition:transform .2s}
+.ver::after{content:"";position:absolute;inset:0;border-radius:20px}
+.ver:focus-visible{outline:0}.ver:focus-visible::after{outline:3px solid var(--deep);outline-offset:-3px}
+.certs li:hover .ver svg{transform:translateX(5px)}
+#cert img{display:block;margin:auto;max-width:100%;height:auto;max-height:calc(100dvh - 190px);width:auto;border-radius:12px;background:#fff}
+#cert p{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;margin-top:12px;font-size:16px}
+#cert a{display:inline-block;padding:8px 0;text-underline-offset:4px}
 .certs li:nth-child(2){background:#dcb4d3}
 .certs li:nth-child(3){background:#ee94b4}
 .certs li>svg{width:100%;height:auto}
@@ -267,12 +276,13 @@ footer li{grid-template-columns:42px minmax(0,1fr);gap:8px 10px}footer li>svg{wi
 <h2 class="rule"><svg class="star" aria-hidden="true"><use href="#s"/></svg>Certificaciones</h2>
 <ul class="certs">
 <li><svg viewBox="0 0 380 220" aria-hidden="true"><path d="M250 0H380V220H190Z" fill="#eda3bf"/><g transform="translate(118 24) rotate(-8 70 100)"><rect width="128" height="240" rx="20" fill="#331329"/><rect x="8" y="8" width="112" height="224" rx="13" fill="#fff3f1"/><circle cx="32" cy="38" r="14" fill="#c23c76"/><path d="M56 32H106M56 44H90" stroke="#331329" stroke-width="5" stroke-linecap="round"/><g fill="#eda3bf"><rect x="16" y="66" width="46" height="46" rx="6"/><rect x="66" y="66" width="46" height="46" rx="6" fill="#c23c76"/><rect x="16" y="116" width="46" height="46" rx="6" fill="#5a1f3a"/><rect x="66" y="116" width="46" height="46" rx="6"/></g></g><g transform="translate(258 50)"><path d="M12 0H78Q90 0 90 12V42Q90 54 78 54H34L16 70V54H12Q0 54 0 42V12Q0 0 12 0Z" fill="#331329"/><path d="M45 42C20 26 28 12 37 12 42 12 45 18 45 18S48 12 53 12C62 12 70 26 45 42Z" fill="#f3b3ca"/></g></svg>
-<div><h3>Marketing en Redes Sociales</h3><span class="pill">HubSpot Academy, 10/2026</span></div></li>
+<div><h3>Marketing en Redes Sociales</h3><span class="pill">HubSpot Academy, 10/2026</span><button class="ver" type="button" data-c="0" aria-label="Ver certificado: Marketing en Redes Sociales">Ver certificado <svg aria-hidden="true"><use href="#go"/></svg></button></div></li>
 <li><svg viewBox="0 0 380 220" aria-hidden="true"><circle cx="190" cy="180" r="140" fill="#cb95c0"/><path d="M190 190Q130 158 62 176V84Q130 66 190 98Z" fill="#fff3f1"/><path d="M190 190Q250 158 318 176V84Q250 66 190 98Z" fill="#f8dde3"/><path d="M62 176Q130 158 190 190 250 158 318 176V190Q250 174 190 204 130 174 62 190Z" fill="#5a1f3a"/><path d="M84 106Q130 96 168 114M84 128Q130 118 168 136M84 150Q130 140 168 158M212 114Q250 96 296 106M212 136Q250 118 296 128M212 158Q240 144 262 142" class="line" style="color:#a86d9a;stroke-width:4"/><g fill="#c23c76"><use href="#s" x="164" y="26" width="52" height="52"/><use href="#s" x="106" y="30" width="26" height="26" fill="#fff3f1"/><use href="#s" x="252" y="22" width="30" height="30" fill="#331329"/></g></svg>
-<div><h3>Storytelling en el Marketing Digital</h3><span class="pill">Santander Open Academy, 10/2026</span></div></li>
+<div><h3>Storytelling en el Marketing Digital</h3><span class="pill">Santander Open Academy, 10/2026</span><button class="ver" type="button" data-c="1" aria-label="Ver certificado: Storytelling en el Marketing Digital">Ver certificado <svg aria-hidden="true"><use href="#go"/></svg></button></div></li>
 <li><svg viewBox="0 0 380 220" aria-hidden="true"><path d="M0 0H150L80 220H0Z" fill="#f3b3ca"/><rect x="82" y="34" width="216" height="142" rx="12" fill="#331329"/><rect x="92" y="44" width="196" height="122" rx="5" fill="#fff3f1"/><g fill="#eda3bf"><rect x="110" y="122" width="20" height="32"/><rect x="138" y="106" width="20" height="48"/><rect x="166" y="88" width="20" height="66" fill="#c23c76"/><rect x="194" y="68" width="20" height="86" fill="#5a1f3a"/></g><circle cx="252" cy="84" r="24" fill="#eda3bf"/><path d="M252 84V60A24 24 0 0 1 273 96Z" fill="#c23c76"/><path d="M230 126H274M230 142H260" class="line" style="stroke-width:5"/><path d="M52 176H328L316 194Q314 198 308 198H72Q66 198 64 194Z" fill="#5a1f3a"/></svg>
-<div><h3>Power BI</h3><span class="pill">Santander Open Academy, 10/2026</span></div></li>
+<div><h3>Power BI</h3><span class="pill">Santander Open Academy, 10/2026</span><button class="ver" type="button" data-c="2" aria-label="Ver certificado: Power BI">Ver certificado <svg aria-hidden="true"><use href="#go"/></svg></button></div></li>
 </ul></section>
+<dialog id="cert" aria-labelledby="ctitle"><div class="phead"><h3 id="ctitle"></h3><button class="btn" id="cclose" type="button">Cerrar</button></div><img id="cimg" alt=""><p><span id="cinfo"></span><a id="clink" target="_blank" rel="noopener"></a></p></dialog>
 </main>
 
 <footer id="contacto">
@@ -350,6 +360,22 @@ document.getElementById('works').addEventListener('click',e=>{
 document.getElementById('pclose').addEventListener('click',()=>dlg.close());
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
 dlg.addEventListener('close',()=>{vid.pause();vid.removeAttribute('src');vid.load()});
+
+// Certificados: imágenes y PDF en la carpeta certificados
+const certs=[
+  {f:'marketing-redes-sociales',t:'Marketing en Redes Sociales',i:'HubSpot Academy. Válido del 10 de octubre de 2026 al 8 de noviembre de 2028',w:1140,h:880,x:'webp'},
+  {f:'storytelling-marketing-digital',t:'Storytelling en el Marketing Digital',i:'Santander Open Academy. Terminado el 4 de octubre de 2026, 8 horas',w:1650,h:1032,x:'pdf'},
+  {f:'power-bi',t:'Power BI',i:'Santander Open Academy. Terminado el 5 de octubre de 2026, 8 horas',w:1650,h:1032,x:'pdf'}];
+const cd=document.getElementById('cert'),ci=document.getElementById('cimg'),cl=document.getElementById('clink');
+for(const b of document.querySelectorAll('.ver'))b.addEventListener('click',()=>{
+  const c=certs[b.dataset.c];
+  document.getElementById('ctitle').textContent=c.t;document.getElementById('cinfo').textContent=c.i;
+  ci.removeAttribute('src');ci.width=c.w;ci.height=c.h;ci.alt=`Certificado de ${c.t} a nombre de Ariana Lucia Morales Cateriano. ${c.i}`;ci.src=`certificados/${c.f}.webp`;
+  cl.href=`certificados/${c.f}.${c.x}`;cl.textContent=c.x==='pdf'?'Abrir el PDF original':'Ver en tamaño completo';
+  cd.showModal();
+});
+document.getElementById('cclose').addEventListener('click',()=>cd.close());
+cd.addEventListener('click',e=>{if(e.target===cd)cd.close()});
 
 // Áreas y filtros: marcan la presentación y muestran los proyectos de esa habilidad
 const areas=[...document.querySelectorAll('.skills button')],filtros=[...document.querySelectorAll('.filters button')];
