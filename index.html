@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Ariana Morales Cateriano</title>
-<meta name="claude:search" content="Portafolio web personal de Ariana Morales Cateriano, estudiante de Ciencias de la Comunicación. Presenta su perfil, herramientas, un proyecto de voluntariado, certificaciones y contacto. Reúne videos y un plan de marketing en PDF que se filtran por habilidad, y muestra cada certificado al tocarlo. Incluye stickers que se arrastran, áreas que resaltan texto y un escenario animado. Estilo collage en rosados y ciruela, con retrato en blanco y negro. También: portfolio, CV web, página personal.">
+<meta name="claude:search" content="Portafolio web personal de Ariana Morales Cateriano, estudiante de Ciencias de la Comunicación. Presenta su perfil, herramientas, un proyecto de voluntariado, certificaciones y contacto. Reúne videos y un plan de marketing en PDF que se filtran por habilidad, muestra cada certificado al tocarlo y ofrece contacto por WhatsApp. Incluye stickers que se arrastran, áreas que resaltan texto y un escenario animado. Estilo collage en rosados y ciruela, con retrato en blanco y negro. También: portfolio, CV web, página personal.">
 <meta name="description" content="Portafolio 2026 de Ariana Morales Cateriano: comunicación institucional, marketing y diseño gráfico.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:title" content="Ariana Morales Cateriano | Portafolio 2026">
@@ -170,6 +170,13 @@ dialog video{display:block;margin:auto;max-width:100%;max-height:calc(100dvh - 1
 .certs div{background:#fff8f6;padding:20px 22px 24px;display:flex;flex-direction:column;gap:16px;flex:1;justify-content:space-between;align-items:flex-start}
 .pill{background:var(--panel);border-radius:22px;padding:7px 16px;font-size:15px;line-height:1.35}
 
+/* WhatsApp */
+.wa{position:fixed;z-index:6;right:max(18px,env(safe-area-inset-right));bottom:max(18px,env(safe-area-inset-bottom));display:flex;align-items:center;height:60px;border-radius:30px;background:#25d366;color:#0b2e18;text-decoration:none;font-weight:500;box-shadow:0 6px 18px #33132952;transition:background .2s}
+.wa svg{width:32px;height:32px;margin:14px;fill:#fff;flex:none}
+.wa span{max-width:0;overflow:hidden;white-space:nowrap;transition:max-width .3s,padding .3s}
+.wa:hover span,.wa:focus-visible span{max-width:200px;padding-left:22px}
+@media print{.wa{display:none}}
+
 /* contacto */
 footer{background:var(--panel);position:relative;overflow:hidden}
 footer .w{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:52px}
@@ -292,6 +299,7 @@ footer li{grid-template-columns:42px minmax(0,1fr);gap:8px 10px}footer li>svg{wi
 <li><svg viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M5 10v9M5 5v.1M10 19v-9M10 14q0-4 4.5-4T19 14v5"/></svg><a href="https://www.linkedin.com/in/ariana-morales-cateriano">linkedin.com/in/ariana-morales-cateriano</a></li></ul></div>
 <p class="bye">Gracias por visitar<br>mi portafolio<svg aria-hidden="true"><use href="#swash"/></svg></p></div>
 </footer>
+<a class="wa" href="https://wa.me/51962295766?text=Hola%20Ariana%2C%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20contactarte." target="_blank" rel="noopener" aria-label="Escríbeme por WhatsApp"><span>Escríbeme</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
 
 <script>
 {
