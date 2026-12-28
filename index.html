@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Ariana Morales Cateriano</title>
+<meta name="claude:search" content="Portafolio web personal de Ariana Morales Cateriano, estudiante de Ciencias de la Comunicación. Presenta su perfil, herramientas, un proyecto de voluntariado, certificaciones y contacto. Incluye stickers que se arrastran, áreas que resaltan texto y un escenario animado. Estilo collage en rosados y ciruela, con retrato en blanco y negro. También: portfolio, CV web, página personal.">
+<meta name="description" content="Portafolio 2026 de Ariana Morales Cateriano: comunicación institucional, marketing y diseño gráfico.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta property="og:title" content="Ariana Morales Cateriano | Portafolio 2026">
+<meta property="og:description" content="Comunicación institucional, marketing y diseño gráfico.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#fcf1ee">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=DM+Serif+Display&family=Outfit:wght@300..600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fcf1ee;--panel:#f8dde3;--pink:#eda3bf;--deep:#c23c76;--wine:#5a1f3a;--ink:#331329;--serif:"DM Serif Display",Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:104px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 Outfit,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;text-wrap:balance}
+h2{font-size:clamp(32px,3.4vw,44px);display:flex;gap:16px;align-items:center}
+h3{font-size:25px}
+a{color:inherit}
+svg{display:block}
+:focus-visible{outline:3px solid var(--deep);outline-offset:3px}
+.w{width:min(1200px,100% - 40px);margin-inline:auto}
+.star{width:28px;height:28px;fill:var(--deep);flex:none}
+.line{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:48px;padding:10px 26px;border-radius:99px;border:1.5px solid var(--ink);background:none;color:inherit;font:inherit;font-weight:500;text-decoration:none;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:#fff}
+.btn svg{width:20px;height:20px}
+.btn.fill{background:var(--pink);border-color:var(--pink)}
+.btn.fill:hover{background:var(--ink);border-color:var(--ink)}
+
+/* portada */
+.bar{position:sticky;top:0;z-index:5;transition:background .25s,box-shadow .25s}
+.bar.on{background:var(--bg);box-shadow:0 1px 0 var(--pink)}
+.top{position:relative;overflow:hidden;margin-top:-90px;padding-top:90px}
+.blob{position:absolute;left:0;top:0;width:max(60px,(100vw - 1200px)/2 - 12px);height:480px}
+@media(max-width:1439px){.blob path+path{display:none}}
+header{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px 28px;padding-block:20px}
+.logo{font:400 25px/.95 var(--serif);text-decoration:none;display:flex;gap:8px;align-items:center}
+.logo .star{width:20px;height:20px;fill:none;stroke:var(--ink);stroke-width:4}
+nav{display:flex;gap:4px 26px}
+nav a{text-decoration:none;font-size:16px;padding:10px 0;border-bottom:2px solid transparent;white-space:nowrap}
+nav a:hover,nav a[aria-current]{border-color:var(--deep)}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:24px;align-items:center;position:relative}
+.hi{padding:20px 0 56px clamp(0px,4vw,56px);position:relative;z-index:1}
+h1 small{display:block;font-size:.66em}
+h1{font-size:clamp(44px,5.9vw,76px);line-height:1}
+h1 em{font-style:normal;color:var(--deep);background:linear-gradient(100deg,#b52f6a,#e37ba4);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+h1 span{display:block}
+.swash{width:min(250px,60%);height:14px;color:var(--deep);margin:8px 0 22px}
+.lead{font-size:clamp(19px,1.7vw,22px);font-weight:500;line-height:1.4;max-width:24em;text-wrap:balance;margin-bottom:30px}
+.art{position:relative;align-self:end;aspect-ratio:600/540}
+.art>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.art .cut{position:absolute;left:12%;bottom:0;width:77%;height:99%;overflow:hidden}
+.cut img{width:100%;height:auto;display:block}
+.bubble{position:absolute;right:0;top:9%;background:var(--wine);color:#fff3f1;border-radius:14px;padding:12px 20px;font:400 clamp(18px,1.9vw,25px)/1.1 var(--serif);transform:rotate(-7deg);text-align:center}
+.bubble::after{content:"";position:absolute;left:22%;top:calc(100% - 2px);border:solid transparent;border-width:16px 0 0 20px;border-top-color:var(--wine)}
+
+.cut{pointer-events:none}
+.stk{position:absolute;border:0;padding:0;background:none;color:inherit;cursor:grab;touch-action:none;translate:var(--x,0) var(--y,0);user-select:none;-webkit-user-select:none}
+.stk:active{cursor:grabbing}.stk svg{width:100%;height:auto;overflow:visible;pointer-events:none}
+#mega-b{left:1%;top:11%;width:21%}#clap{left:79%;top:42%;width:22%;transform:rotate(5deg)}
+.arm{transform-origin:4px 16px;transform:rotate(-20deg);transition:transform .12s}
+#clap.hit .arm{transform:none}
+#mega-b.hit svg{animation:shake .5s}
+.stk.bubble{padding:12px 20px;background:var(--wine);color:#fff3f1}
+.stk.bubble.hit{animation:pop .4s}
+@keyframes shake{25%{transform:rotate(-14deg) scale(1.1)}60%{transform:rotate(10deg) scale(1.1)}}
+@keyframes pop{50%{transform:rotate(3deg) scale(1.14)}}
+
+/* sobre mí */
+mark{background:none;color:inherit;border-radius:5px;transition:background .25s,box-shadow .25s}
+mark.lit{background:#f092b4;box-shadow:0 0 0 3px #f092b4}
+.skills button{display:grid;grid-template-columns:76px minmax(0,1fr);gap:20px;align-items:center;width:100%;margin-top:16px;padding:12px;border:0;border-radius:52px 20px 20px 52px;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer;transition:background .2s}
+.skills button:hover{background:#fcebee}
+.skills button[aria-pressed=true]{background:#fff8f6}
+.skills button[aria-pressed=true] .ico{background:var(--deep);color:#fff}
+.skills strong{display:block;font:400 25px/1.1 var(--serif)}
+.skills .ico{transition:background .2s,color .2s}
+.about .tip{font-size:15px}
+.about{background:var(--panel);border-radius:26px;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);position:relative;z-index:1}
+.about>section{padding:clamp(28px,4vw,48px)}
+.about>section+section{position:relative}
+.about>section+section::before{content:"";position:absolute;left:0;top:48px;bottom:48px;border-left:1.5px solid var(--ink);opacity:.55}
+.about p{margin-top:16px;max-width:62ch}
+.ico{width:76px;height:76px;border-radius:50%;background:var(--pink);display:grid;place-items:center}
+.ico svg{width:36px;height:36px}
+
+/* proyecto */
+.proj{margin-block:clamp(56px,7vw,88px);background:linear-gradient(105deg,#451930,#7c2c4f);color:#ffeef2;border-radius:26px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,52px);padding:clamp(24px,4vw,48px);align-items:center}
+.proj h2{color:#f9bdd1;align-items:flex-start}
+.proj h2 .star{fill:#f092b4;margin-top:6px}
+.proj .meta{margin:12px 0 24px;font-size:18px}
+.proj dl{display:grid;gap:14px}
+.proj dt{color:#f9bdd1;font-weight:500}
+.big{display:flex;align-items:center;gap:16px;margin-top:4px}
+.big b{font:400 72px/.9 var(--serif);color:#fff}
+.scene{border-radius:16px;overflow:hidden}
+.scene{position:relative}
+.scene svg{width:100%;height:auto}
+.scene .btn{position:absolute;right:14px;bottom:14px;background:#fff3f1;color:var(--ink);border-color:#fff3f1}
+.scene .btn:hover{background:var(--pink)}
+.beam{transform-origin:300px 0}.cf{opacity:0}
+.go .p{animation:hop .36s ease-in-out infinite alternate}
+.go .beam{animation:sway 1.4s ease-in-out infinite alternate}
+.go .cf{animation:fall 2.4s linear infinite}
+@keyframes hop{to{transform:translateY(-13px)}}
+@keyframes sway{from{transform:rotate(-9deg)}to{transform:rotate(9deg)}}
+@keyframes fall{0%{opacity:1;transform:translateY(-30px)}100%{opacity:1;transform:translateY(470px)}}
+#piezas{grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+#piezas:empty{display:none}
+#piezas img,#piezas video{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block}
+
+/* certificaciones */
+
+.rule::after{content:"";flex:1;margin-left:8px;border-top:1.5px solid var(--pink)}
+.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:30px 0 clamp(56px,7vw,88px)}
+.certs li{transition:transform .25s,box-shadow .25s;background:#f3b3ca;border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.certs li:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 14px 0 -4px #f3bace}
+.certs li:nth-child(2){background:#dcb4d3}
+.certs li:nth-child(3){background:#ee94b4}
+.certs li>svg{width:100%;height:auto}
+.certs div{background:#fff8f6;padding:20px 22px 24px;display:flex;flex-direction:column;gap:16px;flex:1;justify-content:space-between;align-items:flex-start}
+.pill{background:var(--panel);border-radius:22px;padding:7px 16px;font-size:15px;line-height:1.35}
+
+/* contacto */
+footer{background:var(--panel);position:relative;overflow:hidden}
+footer .w{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px;align-items:center;padding-block:52px}
+footer li{display:grid;grid-template-columns:46px minmax(0,auto) auto;justify-content:start;align-items:center;gap:8px 14px;margin-top:18px}
+footer li>svg{width:46px;height:46px;padding:11px;border:1.5px solid var(--ink);border-radius:50%;flex:none}
+footer li a{flex:0 1 auto;overflow-wrap:anywhere;text-underline-offset:4px;text-decoration-color:var(--deep)}
+footer .btn{min-height:44px;padding:6px 18px;font-size:15px}
+.corner{position:absolute;right:0;bottom:0;width:190px;height:170px}
+.bye{font:500 clamp(34px,3.4vw,44px)/1.05 Caveat,cursive;transform:rotate(-5deg);position:relative;text-align:center;padding-bottom:24px}
+.bye svg{width:210px;height:14px;margin:4px auto 0;color:var(--deep)}
+
+@media(max-width:1000px){.bar{top:-76px}html{scroll-padding-top:84px}.top{margin-top:-150px;padding-top:150px}header{flex-wrap:wrap}nav{order:3;width:100%;overflow-x:auto;gap:22px}nav a{flex:none}}
+@media(max-width:860px){
+.about,.proj,footer .w{grid-template-columns:minmax(0,1fr)}
+.about>section+section{padding-top:8px}.about>section+section::before{display:none}
+.scene{order:-1}}
+@media(max-width:680px){
+.hero{grid-template-columns:minmax(0,1fr);gap:0}.hi{padding:16px 0 24px}
+.blob{display:none}
+.certs{grid-template-columns:minmax(0,1fr)}
+footer li{grid-template-columns:42px minmax(0,1fr);gap:8px 10px}footer li>svg{width:42px;height:42px}footer li a{font-size:clamp(13px,3.9vw,17px)}.stk.bubble{padding:8px 12px;font-size:16px}footer li .btn{grid-column:2;justify-self:start}
+.logo{font-size:23px}header .btn{padding-inline:18px;min-height:44px}
+.corner{width:110px;height:100px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}.go .cf{opacity:0}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="s" viewBox="0 0 48 48" overflow="visible"><path d="M24 1C26 17 30 21 46 24 30 27 26 31 24 47 22 31 18 27 2 24 18 21 22 17 24 1Z"/></symbol>
+<symbol id="go" viewBox="0 0 24 24"><path class="line" d="M4 12h16M14 6l6 6-6 6"/></symbol>
+<symbol id="swash" viewBox="0 0 250 14" preserveAspectRatio="none"><path d="M3 10Q110-2 247 6" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/></symbol>
+<symbol id="mega" viewBox="0 0 120 110" overflow="visible"><g stroke="#331329" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M28 66l10 32q3 7 10 5t5-9L44 62Z" fill="#c23c76"/><path d="M12 48L68 10 90 72 26 72Q8 68 12 48Z" fill="#fff3f1"/><path d="M12 48Q8 68 26 72L40 72 32 35Z" fill="#eda3bf"/><ellipse cx="79" cy="41" rx="11" ry="33" transform="rotate(-19 79 41)" fill="#eda3bf"/><path d="M96 14l8-13M104 30l15-7M107 46l15 2" fill="none"/></g></symbol>
+</svg>
+
+<div class="bar"><header class="w">
+<a class="logo" href="#inicio"><span>Ariana<br>Morales</span><svg class="star" aria-hidden="true"><use href="#s"/></svg></a>
+<nav aria-label="Secciones"><a href="#inicio" aria-current="true">Inicio</a><a href="#sobre-mi">Sobre mí</a><a href="#habilidades">Habilidades</a><a href="#proyecto">Proyecto</a><a href="#certificaciones">Certificaciones</a></nav>
+<a class="btn" href="#contacto">Contacto</a>
+</header></div>
+<div class="top" id="inicio">
+<svg class="blob" viewBox="0 0 130 480" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H55C20 130 128 190 128 300 128 390 50 430 0 470Z" fill="#f8dde3"/><path d="M55 0C20 130 128 190 128 300 128 390 50 430 0 470" fill="none" stroke="#5a1f3a"/></svg>
+
+<div class="hero w">
+<div class="hi">
+<h1><small>Hola, soy</small><span>Ariana</span> <span><em>Morales</em></span> <span>Cateriano</span></h1>
+<svg class="swash" aria-hidden="true"><use href="#swash"/></svg>
+<p class="lead">Comunicación institucional, Marketing y diseño gráfico</p>
+<a class="btn fill" href="#sobre-mi">Conoce más sobre mí <svg aria-hidden="true"><use href="#go"/></svg></a>
+</div>
+<div class="art">
+<svg viewBox="0 0 600 540" aria-hidden="true">
+<path d="M640-110H1500V540H540Z" fill="#f3bace"/>
+<path d="M18 330H330V540H52Z" fill="#e689ad"/>
+<circle cx="318" cy="300" r="238" fill="#eda3bf"/>
+<use href="#s" x="30" y="230" width="38" height="38" fill="#c23c76"/>
+<path d="M500 500C545 430 580 420 560 462S560 500 640 430" fill="none" stroke="#c23c76" stroke-width="4" stroke-linecap="round"/>
+</svg>
+<div class="cut"><img src="ariana.webp" width="957" height="1229" alt="Retrato en blanco y negro de Ariana Morales, con lentes y cabello largo"></div>
+<button class="stk" id="mega-b" type="button" aria-label="Megáfono: tócalo o arrástralo"><svg viewBox="0 0 126 110"><use href="#mega" width="120" height="110"/></svg></button>
+<button class="stk" id="clap" type="button" aria-label="Claqueta: tócala o arrástrala"><svg viewBox="-4 -34 134 150"><rect y="34" width="122" height="78" rx="6" fill="#331329"/><path d="M12 62H110M12 84H110M46 62V104" stroke="#a87690" stroke-width="1.5"/><rect y="18" width="122" height="18" fill="#fff3f1"/><path d="M12 18H30L20 36H2ZM48 18H66L56 36H38ZM84 18H102L92 36H74Z" fill="#331329"/><g class="arm"><rect y="-2" width="122" height="18" fill="#fff3f1"/><path d="M2-2H20L30 16H12ZM38-2H56L66 16H48ZM74-2H92L102 16H84ZM110-2H122V16H120Z" fill="#331329"/></g><circle cx="7" cy="17" r="5" fill="#c23c76"/></svg></button>
+<button class="stk bubble" type="button" aria-label="Portafolio 2026: globo que puedes arrastrar">Portafolio<br>2026</button>
+</div>
+</div>
+</div>
+
+<main>
+<div class="about w">
+<section id="sobre-mi"><h2><svg class="star" aria-hidden="true"><use href="#s"/></svg>Sobre mí</h2>
+<p>Soy Ariana Morales, estudiante de sexto ciclo de Ciencias de la Comunicación en la UNSA, en el quinto superior. <mark data-k="d">Diseño piezas gráficas</mark>, <mark data-k="v">edito fotos y videos</mark>, y <mark data-k="m">elaboro planes de marketing para redes sociales, mercado, visibilidad y crecimiento de negocios</mark>.</p>
+<p>Trabajo con <mark data-k="d">Canva, Photoshop, Illustrator</mark> y <mark data-k="v">CapCut</mark>, y <mark data-k="m">uso el storytelling para que cada publicación tenga un propósito y conecte con su público</mark>. Me he certificado en <mark data-k="m">Marketing en Redes Sociales, Storytelling y Power BI</mark>, lo que me ayuda a unir la creatividad con la estrategia.</p>
+<p>También he organizado actividades de voluntariado de hasta 50 asistentes, una experiencia que fortaleció mi organización, iniciativa y trabajo en equipo. Me entusiasma seguir aprendiendo y aportar ideas frescas a cada proyecto.</p>
+</section>
+<section id="habilidades"><h2><svg class="star" aria-hidden="true"><use href="#s"/></svg>Herramientas y habilidades</h2>
+<p class="tip">Toca un área para ver en mi presentación cómo la trabajo.</p>
+<ul class="skills">
+<li><button type="button" data-k="d" aria-pressed="false"><span class="ico"><svg viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M4 20l1.2-5L16.5 3.7a1.8 1.8 0 0 1 2.6 0l1.2 1.2a1.8 1.8 0 0 1 0 2.6L9 18.8ZM14 6.2l3.8 3.8"/></svg></span><span><strong>Diseño</strong>Canva, Photoshop, Illustrator, CorelDRAW</span></button></li>
+<li><button type="button" data-k="v" aria-pressed="false"><span class="ico"><svg viewBox="0 0 24 24" class="line" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M10 9v6l5-3Z" fill="currentColor"/></svg></span><span><strong>Video</strong>CapCut</span></button></li>
+<li><button type="button" data-k="m" aria-pressed="false"><span class="ico"><svg viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M4 21v-5M10 21v-8M16 21v-6M21 21V11M3 11l6-5 5 4 7-7M16 3h5v5"/></svg></span><span><strong>Marketing</strong>Redes sociales, storytelling, Power BI</span></button></li>
+</ul></section>
+</div>
+
+<section class="proj w" id="proyecto">
+<div><h2><svg class="star" aria-hidden="true"><use href="#s"/></svg>Primer Encuentro Cultural de Voluntarios</h2>
+<p class="meta">JUNDESON, diciembre 2024</p>
+<dl><div><dt>Mi rol</dt><dd>Voluntaria y organizadora</dd></div>
+<div><dt>Qué hice</dt><dd>Organicé el encuentro para promover la cultura y la integración entre voluntarios.</dd></div>
+<div><dt>Resultado</dt><dd class="big"><b id="n">50</b><span>asistentes<br>aproximadamente</span></dd></div></dl></div>
+<div class="scene"><svg id="scene" viewBox="0 0 600 440" role="img" aria-label="Ilustración de un público frente a un escenario con banderines"></svg><button class="btn" id="fiesta" type="button">Animar al público</button></div>
+<div id="piezas"></div>
+</section>
+
+<section class="w" id="certificaciones">
+<h2 class="rule"><svg class="star" aria-hidden="true"><use href="#s"/></svg>Certificaciones</h2>
+<ul class="certs">
+<li><svg viewBox="0 0 380 220" aria-hidden="true"><path d="M250 0H380V220H190Z" fill="#eda3bf"/><g transform="translate(118 24) rotate(-8 70 100)"><rect width="128" height="240" rx="20" fill="#331329"/><rect x="8" y="8" width="112" height="224" rx="13" fill="#fff3f1"/><circle cx="32" cy="38" r="14" fill="#c23c76"/><path d="M56 32H106M56 44H90" stroke="#331329" stroke-width="5" stroke-linecap="round"/><g fill="#eda3bf"><rect x="16" y="66" width="46" height="46" rx="6"/><rect x="66" y="66" width="46" height="46" rx="6" fill="#c23c76"/><rect x="16" y="116" width="46" height="46" rx="6" fill="#5a1f3a"/><rect x="66" y="116" width="46" height="46" rx="6"/></g></g><g transform="translate(258 50)"><path d="M12 0H78Q90 0 90 12V42Q90 54 78 54H34L16 70V54H12Q0 54 0 42V12Q0 0 12 0Z" fill="#331329"/><path d="M45 42C20 26 28 12 37 12 42 12 45 18 45 18S48 12 53 12C62 12 70 26 45 42Z" fill="#f3b3ca"/></g></svg>
+<div><h3>Marketing en Redes Sociales</h3><span class="pill">HubSpot Academy, 10/2026</span></div></li>
+<li><svg viewBox="0 0 380 220" aria-hidden="true"><circle cx="190" cy="180" r="140" fill="#cb95c0"/><path d="M190 190Q130 158 62 176V84Q130 66 190 98Z" fill="#fff3f1"/><path d="M190 190Q250 158 318 176V84Q250 66 190 98Z" fill="#f8dde3"/><path d="M62 176Q130 158 190 190 250 158 318 176V190Q250 174 190 204 130 174 62 190Z" fill="#5a1f3a"/><path d="M84 106Q130 96 168 114M84 128Q130 118 168 136M84 150Q130 140 168 158M212 114Q250 96 296 106M212 136Q250 118 296 128M212 158Q240 144 262 142" class="line" style="color:#a86d9a;stroke-width:4"/><g fill="#c23c76"><use href="#s" x="164" y="26" width="52" height="52"/><use href="#s" x="106" y="30" width="26" height="26" fill="#fff3f1"/><use href="#s" x="252" y="22" width="30" height="30" fill="#331329"/></g></svg>
+<div><h3>Storytelling en el Marketing Digital</h3><span class="pill">Santander Open Academy, 10/2026</span></div></li>
+<li><svg viewBox="0 0 380 220" aria-hidden="true"><path d="M0 0H150L80 220H0Z" fill="#f3b3ca"/><rect x="82" y="34" width="216" height="142" rx="12" fill="#331329"/><rect x="92" y="44" width="196" height="122" rx="5" fill="#fff3f1"/><g fill="#eda3bf"><rect x="110" y="122" width="20" height="32"/><rect x="138" y="106" width="20" height="48"/><rect x="166" y="88" width="20" height="66" fill="#c23c76"/><rect x="194" y="68" width="20" height="86" fill="#5a1f3a"/></g><circle cx="252" cy="84" r="24" fill="#eda3bf"/><path d="M252 84V60A24 24 0 0 1 273 96Z" fill="#c23c76"/><path d="M230 126H274M230 142H260" class="line" style="stroke-width:5"/><path d="M52 176H328L316 194Q314 198 308 198H72Q66 198 64 194Z" fill="#5a1f3a"/></svg>
+<div><h3>Power BI</h3><span class="pill">Santander Open Academy, 10/2026</span></div></li>
+</ul></section>
+</main>
+
+<footer id="contacto">
+<svg class="corner" viewBox="0 0 190 170" aria-hidden="true"><path d="M0 170Q40 40 190 0V170Z" fill="#eda3bf"/><use href="#s" x="118" y="92" width="40" height="40" fill="#fff3f1"/></svg>
+<div class="w"><div><h2><svg class="star" aria-hidden="true"><use href="#s"/></svg>Contacto</h2>
+<ul><li><svg viewBox="0 0 24 24" class="line" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M3 6l9 7 9-7"/></svg><a href="mailto:arianaluciamoralescateriano@gmail.com">arianaluciamoralescateriano@gmail.com</a><button class="btn" id="copy" type="button">Copiar correo</button></li>
+<li><svg viewBox="0 0 24 24" class="line" aria-hidden="true"><path d="M5 10v9M5 5v.1M10 19v-9M10 14q0-4 4.5-4T19 14v5"/></svg><a href="https://www.linkedin.com/in/ariana-morales-cateriano">linkedin.com/in/ariana-morales-cateriano</a></li></ul></div>
+<p class="bye">Gracias por visitar<br>mi portafolio<svg aria-hidden="true"><use href="#swash"/></svg></p></div>
+</footer>
+
+<script>
+{
+// Piezas del encuentro: pon los archivos junto a esta página y agrégalos aquí, por ejemplo
+// {src:'afiche.jpg', alt:'Afiche del encuentro'} o {src:'video.mp4', alt:'Video del encuentro'}
+const piezas=[];
+for(const p of piezas){
+  const video=/\.(mp4|webm)$/i.test(p.src),e=document.createElement(video?'video':'img');
+  e.src=p.src;if(video){e.controls=true;e.setAttribute('aria-label',p.alt)}else e.alt=p.alt;
+  document.getElementById('piezas').append(e);
+}
+
+// Ilustración: escenario, banderines y público de 50 personas
+const col=['#f3b3ca','#c23c76','#f8dde3','#a3476f','#e689ad'],flags=[[-10,40,300,6],[300,6,610,34]];
+let s='<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#54204a"/><stop offset="1" stop-color="#d4709b"/></linearGradient></defs><rect width="600" height="440" fill="url(#g)"/><path class="beam" d="M130 0L190 270H410L470 0Z" fill="#f3b3ca" opacity=".22"/><circle cx="300" cy="170" r="92" fill="#f3b3ca"/><path d="M90 250H510L540 292H60Z" fill="#331329"/><path d="M90 250H510L513 255H87Z" fill="#f092b4"/>';
+// presentadora con micrófono
+s+='<path d="M262 250Q258 172 300 168 342 172 338 250Z" fill="#5a1f3a"/><path d="M276 172Q268 104 300 102 332 104 324 172Z" fill="#331329"/><ellipse cx="300" cy="135" rx="17" ry="21" fill="#fbd9d3"/><path d="M283 128Q300 122 316 108 320 118 317 130 315 110 300 111 284 112 283 128Z" fill="#331329"/><path d="M334 200L352 176 326 158" fill="none" stroke="#5a1f3a" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M330 164L318 152" stroke="#fff3f1" stroke-width="6" stroke-linecap="round"/><circle cx="316" cy="150" r="6" fill="#fff3f1"/>';
+for(const [x0,y0,x1,y1] of flags){
+  const mx=(x0+x1)/2,my=Math.max(y0,y1)+26,at=t=>[(1-t)**2*x0+2*t*(1-t)*mx+t*t*x1,(1-t)**2*y0+2*t*(1-t)*my+t*t*y1];
+  s+=`<path d="M${x0} ${y0}Q${mx} ${my} ${x1} ${y1}" fill="none" stroke="#fff3f1" stroke-width="2"/>`;
+  for(let i=0;i<8;i++){const [a,b]=at((i+.2)/8),[c,d]=at((i+.85)/8);s+=`<path d="M${a} ${b}L${c} ${d}L${(a+c)/2} ${(b+d)/2+32}Z" fill="${col[i%5]}"/>`}
+}
+const rows=[14,13,12,11];
+rows.forEach((n,r)=>{for(let i=0;i<n;i++){
+  const k=1+r*.14,x=(i+.5)*600/n,y=300+r*36+(i*7%3)*4,c=col[(i*3+r*2)%5],h=['#331329','#4a1c33','#6b2f3f'][(i+r)%3];
+  s+=`<g class="p" style="animation-delay:-${(i*5+r*3)%7*.1}s"><g transform="translate(${x} ${y}) scale(${k})"><path d="M-19 60V32Q-17 15 0 15T19 32V60Z" fill="${c}"/>${(i+r)%2?`<path d="M-12 26Q-15-13 0-13T12 26Z" fill="${h}"/>`:`<circle r="12" fill="${h}"/>`}</g></g>`}});
+for(let i=0;i<28;i++)s+=`<rect class="cf" x="${(i*83)%590}" width="8" height="13" rx="2" fill="${col[i%5]}" style="animation-delay:-${(i*.37)%2.4}s"/>`;
+document.getElementById('scene').innerHTML=s;
+
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// Animar al público y contar asistentes
+const box=document.querySelector('.scene'),fb=document.getElementById('fiesta'),num=document.getElementById('n');
+let stop;
+fb.addEventListener('click',()=>{
+  if(box.classList.contains('go')){end();return}
+  box.classList.add('go');fb.textContent='Detener';stop=setTimeout(end,7000);
+  if(calm)return;
+  const t0=performance.now();
+  requestAnimationFrame(function f(t){const k=Math.min(1,Math.max(0,t-t0)/1400);num.textContent=Math.round(50*k);if(k<1)requestAnimationFrame(f)});
+});
+function end(){clearTimeout(stop);box.classList.remove('go');fb.textContent='Animar al público'}
+
+// Áreas: resaltan su parte en la presentación
+const areas=[...document.querySelectorAll('.skills button')];
+for(const a of areas)a.addEventListener('click',()=>{
+  const on=a.getAttribute('aria-pressed')!=='true';
+  for(const o of areas)o.setAttribute('aria-pressed',on&&o===a);
+  for(const m of document.querySelectorAll('mark'))m.classList.toggle('lit',on&&m.dataset.k===a.dataset.k);
+  if(on&&innerWidth<=860)document.getElementById('sobre-mi').scrollIntoView();
+});
+
+// Stickers de la portada: se tocan, se arrastran y se mueven con las flechas
+for(const e of document.querySelectorAll('.stk')){
+  let x=0,y=0,from=null,moved=false;
+  const put=()=>{const a=e.parentElement.getBoundingClientRect(),w=e.offsetWidth,h=e.offsetHeight;
+    x=Math.max(-e.offsetLeft,Math.min(a.width-w-e.offsetLeft,x));y=Math.max(-e.offsetTop,Math.min(a.height-h-e.offsetTop,y));
+    e.style.setProperty('--x',x+'px');e.style.setProperty('--y',y+'px')};
+  e.addEventListener('pointerdown',v=>{from=[v.clientX-x,v.clientY-y,v.clientX,v.clientY];moved=false;e.setPointerCapture(v.pointerId)});
+  e.addEventListener('pointermove',v=>{if(!from)return;if(Math.hypot(v.clientX-from[2],v.clientY-from[3])>5)moved=true;if(moved){x=v.clientX-from[0];y=v.clientY-from[1];put()}});
+  for(const n of['pointerup','pointercancel'])e.addEventListener(n,()=>from=null);
+  e.addEventListener('click',()=>{if(moved){moved=false;return}e.classList.add('hit');setTimeout(()=>e.classList.remove('hit'),e.id==='clap'?180:500)});
+  e.addEventListener('keydown',v=>{const d={ArrowLeft:[-12,0],ArrowRight:[12,0],ArrowUp:[0,-12],ArrowDown:[0,12]}[v.key];if(d){v.preventDefault();x+=d[0];y+=d[1];put()}});
+}
+
+// Menú: marca la sección visible
+const links=[...document.querySelectorAll('nav a')],bar=document.querySelector('.bar'),nav=document.querySelector('nav');
+let cur=links[0];
+function spy(){
+  bar.classList.toggle('on',scrollY>30);
+  const seen=links.map(l=>[l,document.querySelector(l.hash).getBoundingClientRect().top]).filter(q=>q[1]<innerHeight*.4);
+  // secciones en la misma fila: gana la primera
+  let now=links[0],top=-1e9;for(const [l,t] of seen)if(t>top+4){now=l;top=t}
+  if(now===cur)return;
+  cur.removeAttribute('aria-current');now.setAttribute('aria-current','true');cur=now;
+  nav.scrollTo({left:now.offsetLeft-nav.offsetLeft-40,behavior:calm?'auto':'smooth'});
+}
+addEventListener('scroll',spy,{passive:true});spy();
+
+
+const b=document.getElementById('copy');
+b.addEventListener('click',async()=>{
+  try{await navigator.clipboard.writeText('arianaluciamoralescateriano@gmail.com');b.textContent='Correo copiado'}
+  catch{b.textContent='Selecciona el correo para copiarlo'}
+  setTimeout(()=>b.textContent='Copiar correo',2500);
+});
+}
+</script>
+</body>
+</html>
