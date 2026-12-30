@@ -6,6 +6,7 @@ Página web estática (HTML, CSS y JavaScript, sin instalación ni compilación)
 - `ariana.webp`: retrato de la portada
 - `proyectos/`: videos (MP4), portadas (WebP) y trabajos de marketing (PDF)
 - `certificados/`: certificados en imagen y PDF
+- `cv/`: CV en PDF e imagen
 - `favicon.svg`: ícono de la pestaña
 
 ## Agregar piezas del encuentro
