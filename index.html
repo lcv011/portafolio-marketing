@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Ariana Morales Cateriano</title>
-<meta name="claude:search" content="Portafolio web personal de Ariana Morales Cateriano, estudiante de Ciencias de la Comunicación. Presenta su perfil, herramientas, un proyecto de voluntariado, certificaciones y contacto. Reúne videos y un plan de marketing en PDF que se filtran por habilidad, muestra cada certificado al tocarlo y ofrece contacto por WhatsApp. Incluye stickers que se arrastran, áreas que resaltan texto y un escenario animado. Estilo collage en rosados y ciruela, con retrato en blanco y negro. También: portfolio, CV web, página personal.">
+<meta name="claude:search" content="Portafolio web personal de Ariana Morales Cateriano, estudiante de Ciencias de la Comunicación. Presenta su perfil, herramientas, un proyecto de voluntariado, certificaciones y contacto. Reúne videos, un plan de marketing y una planificación de redes en PDF que se filtran por habilidad, muestra cada certificado al tocarlo y ofrece contacto por WhatsApp. Incluye stickers que se arrastran, áreas que resaltan texto y un escenario animado. Estilo collage en rosados y ciruela, con retrato en blanco y negro. También: portfolio, CV web, página personal.">
 <meta name="description" content="Portafolio 2026 de Ariana Morales Cateriano: relaciones públicas, comunicación institucional, marketing, edición y diseño gráfico.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta property="og:title" content="Ariana Morales Cateriano | Portafolio 2026">
@@ -113,6 +113,7 @@ mark.lit{background:#f092b4;box-shadow:0 0 0 3px #f092b4}
 .doc article{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);background:#f3b3ca;border-radius:20px;overflow:hidden}
 .doc .sheet{position:relative;min-height:300px;overflow:hidden;background:var(--pink)}
 .doc .sheet img{position:absolute;left:50%;top:32px;width:min(270px,78%);height:auto;transform:translateX(-50%) rotate(-4deg);box-shadow:10px 10px 0 #c97a9b}
+.doc+.doc article{background:#dcb4d3}.doc+.doc .sheet{background:#cb95c0}.doc+.doc .sheet img{box-shadow:10px 10px 0 #a86d9a;transform:translateX(-50%) rotate(4deg)}
 .doc .txt{padding:clamp(24px,3.6vw,44px)}
 .doc h3{font-size:clamp(26px,2.8vw,36px)}
 .doc p{margin:12px 0 18px;max-width:60ch}
@@ -350,10 +351,15 @@ const obras=[
   {k:'v',f:'dia-community-manager',t:'Día del community manager',d:'0:45'},
   {k:'v',f:'dia-periodista-deportivo',t:'Día del periodista deportivo',d:'0:43'},
   {k:'v',f:'santuario-de-chapi',t:'Santuario de Chapi, A Nada Podcast',d:'9:52',ancho:true},
-  {k:'m',f:'plan-de-marketing-doditos'}];
+  {k:'m',f:'plan-de-marketing-doditos',t:'Plan de marketing para Doditos S&amp;D',
+    p:'Plan estratégico para una empresa arequipeña de catering y eventos, de enero a junio de 2027. Su objetivo es aumentar en 18 % las ventas del semestre, con la campaña «Todo en uno, todo Doditos».',
+    l:['Análisis PESTEL y FODA','Buyer persona','Objetivos SMART','Marketing mix (4P)','Presupuesto','Campaña integrada'],b:'Ver el plan completo (PDF)'},
+  {k:'m',f:'planificacion-contenido-redes-sociales',t:'Planificación de contenido en redes sociales',
+    p:'Propuesta para la Escuela Profesional de Ciencias de la Comunicación de la UNSA, hecha con Design Thinking. Parte de una encuesta con 27 respuestas y desarrolla Comunsa, una serie de videos cortos sobre fechas importantes de la comunicación.',
+    l:['Design Thinking','Encuesta a estudiantes','Diagnóstico de redes','SCAMPER','Pilares de contenido','Guiones de video'],b:'Ver la planificación (PDF)'}];
 document.getElementById('works').innerHTML=obras.map((o,i)=>o.k==='v'
   ?`<li data-k="v"${o.ancho?' class="wide"':''}><button class="vid" type="button" data-i="${i}" aria-label="Reproducir: ${o.t}"><img src="proyectos/${o.f}.webp" width="${o.ancho?960:540}" height="${o.ancho?540:960}" alt="" loading="lazy"><span class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l18 10L4 22Z"/></svg></span><span class="cap"><strong>${o.t}</strong><small>Video, ${o.d}</small></span></button></li>`
-  :`<li data-k="m" class="doc"><article><div class="sheet"><img src="proyectos/${o.f}.webp" width="744" height="1053" alt="Portada del plan de marketing de Doditos S&amp;D" loading="lazy"></div><div class="txt"><h3>Plan de marketing para Doditos S&amp;D</h3><p>Plan estratégico para una empresa arequipeña de catering y eventos, de enero a junio de 2027. Su objetivo es aumentar en 18 % las ventas del semestre, con la campaña «Todo en uno, todo Doditos».</p><ul><li class="pill">Análisis PESTEL y FODA</li><li class="pill">Buyer persona</li><li class="pill">Objetivos SMART</li><li class="pill">Marketing mix (4P)</li><li class="pill">Presupuesto</li><li class="pill">Campaña integrada</li></ul><a class="btn" href="proyectos/${o.f}.pdf" target="_blank" rel="noopener">Ver el plan completo (PDF)</a></div></article></li>`).join('');
+  :`<li data-k="m" class="doc"><article><div class="sheet"><img src="proyectos/${o.f}.webp" width="744" height="1053" alt="Portada: ${o.t}" loading="lazy"></div><div class="txt"><h3>${o.t}</h3><p>${o.p}</p><ul>${o.l.map(x=>`<li class="pill">${x}</li>`).join('')}</ul><a class="btn" href="proyectos/${o.f}.pdf" target="_blank" rel="noopener">${o.b}</a></div></article></li>`).join('');
 
 const dlg=document.getElementById('player'),vid=document.getElementById('pvideo');
 document.getElementById('works').addEventListener('click',e=>{
